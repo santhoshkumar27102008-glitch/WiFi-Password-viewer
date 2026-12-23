@@ -1,5 +1,5 @@
 # WiFi-Password-viewer
-A simple program to view saved Wi-Fi password
+#A simple program to view saved Wi-Fi password
 import subprocess
 def get_wifi_profiles():
     try:
